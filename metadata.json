@@ -1,0 +1,6 @@
+{
+  "name": "Kimi Code CODELAB",
+  "description": "Premium Cyber Slate software engineering co-pilot, chatbot, and interactive code snippet locker powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
